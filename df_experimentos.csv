@@ -1,0 +1,37 @@
+experiment_id,date_max,n_repet,random_state,extra_sufixo_mark,fi_cut,n_fib,corte_fib,n_fib_menor,md_center_f_i,mf_center_f_i,mss_center_f_i,msl_center_f_i,md_center_p_i,mf_center_p_i,mss_center_p_i,msl_center_p_i,tscv,n_iter_t_filter,n_iter_t_pred,amp,metricas
+1b2e6988-578a-4553-adf0-8bf83bfc8879,2026-02-01,15,0,_ficut7_feateng0_fi_cut_reduc0.001_fev_26_draft,0.7,20,2,9,13,8,4,2,10,8,1,0,"TimeSeriesSplit(gap=0, max_train_size=None, n_splits=2, test_size=None)",2,2,1,"  CO_MES CO_PRDT CO_GEO1 CO_GEO3  rmse  rmse_lr   r2  r2_lr  acc
+0     03    3103      11     999  34.9     37.1 -0.3   -0.5  0.7"
+ead34cfd-f786-4207-a93e-68e37c9132e4,2026-02-01,15,0,_ficut7_feateng0_fi_cut_reduc0.001_fev_26_draft,0.7,20,2,9,11,9,2,2,8,9,1,1,"TimeSeriesSplit(gap=0, max_train_size=None, n_splits=4, test_size=None)",2,2,1,"  CO_MES CO_PRDT CO_GEO1 CO_GEO3  rmse  rmse_lr   r2  r2_lr  acc
+0     05    3103      11     999  28.7     28.6  0.2    0.2  0.9"
+005f4827-98b1-438b-b3e3-dc27e412da96,2026-02-01,15,0,_ficut7_feateng0_fi_cut_reduc0.001_fev_26_draft,0.7,20,2,9,11,14,3,1,11,10,2,3,"TimeSeriesSplit(gap=0, max_train_size=None, n_splits=5, test_size=None)",2,2,1,"  CO_MES CO_PRDT CO_GEO1 CO_GEO3  rmse  rmse_lr   r2  r2_lr  acc
+0     07    3103      11     999  44.5     47.0  0.4    0.4  0.9"
+642c3547-3254-4f8f-82a5-7710d4b9d66a,2026-02-01,15,0,_ficut7_feateng0_fi_cut_reduc0.001_fev_26_draft,0.7,20,2,9,9,11,2,2,12,8,2,2,"TimeSeriesSplit(gap=0, max_train_size=None, n_splits=5, test_size=None)",2,2,1,"  CO_MES CO_PRDT CO_GEO1 CO_GEO3  rmse  rmse_lr   r2  r2_lr  acc
+0     09    3103      11     999  34.8     32.0  0.5    0.6  1.0"
+7ae75008-0bc2-47b3-a735-4ff71dc398ea,2026-02-01,15,0,_ficut7_feateng0_fi_cut_reduc0.001_fev_26_draft,0.7,20,2,9,9,16,3,1,12,13,3,1,"TimeSeriesSplit(gap=0, max_train_size=None, n_splits=2, test_size=None)",2,2,1,"  CO_MES CO_PRDT CO_GEO1 CO_GEO3  rmse  rmse_lr   r2  r2_lr  acc
+0     11    3103      11     999  25.4     31.6  0.1   -0.4  0.8"
+ba660c75-acaf-491c-8ca0-bc1d68b6a646,2026-02-01,15,0,_ficut7_feateng0_fi_cut_reduc0.001_fev_26_draft,0.7,20,2,9,8,17,3,3,8,17,4,2,"TimeSeriesSplit(gap=0, max_train_size=None, n_splits=2, test_size=None)",2,2,1,"  CO_MES CO_PRDT CO_GEO1 CO_GEO3  rmse  rmse_lr   r2  r2_lr  acc
+0     01    3103      11     999  24.4     21.7  0.3    0.4  0.7"
+775699bc-a0a8-4ce1-897c-bda96223cc72,2026-02-01 00:00:00,15,0,_ficut7_feateng0_fi_cut_reduc0.001_fev_26_draft,0.7,20,2,9,3,4,2,1,17,6,3,2,"TimeSeriesSplit(gap=0, max_train_size=None, n_splits=2, test_size=None)",13,13,1,"  CO_MES CO_PRDT CO_GEO1 CO_GEO3  rmse  rmse_lr   r2  r2_lr  acc
+0     03    3103      11     999  34.7     37.1 -0.3   -0.5  0.8"
+ebd45fb0-cb4f-4eac-a8b2-18193e6794a1,2026-02-01 00:00:00,15,0,_ficut7_feateng0_fi_cut_reduc0.001_fev_26_draft,0.7,20,2,9,3,6,1,0,14,9,1,2,"TimeSeriesSplit(gap=0, max_train_size=None, n_splits=4, test_size=None)",13,13,1,"  CO_MES CO_PRDT CO_GEO1 CO_GEO3  rmse  rmse_lr   r2  r2_lr  acc
+0     04    3103      11     999  55.3     58.1  0.3    0.3  0.9"
+9fba9c9f-dd2f-4dc1-bb06-1caae1a26674,2026-02-01 00:00:00,15,0,_ficut7_feateng0_fi_cut_reduc0.001_fev_26_draft,0.7,20,2,9,4,11,1,1,13,9,2,1,"TimeSeriesSplit(gap=0, max_train_size=None, n_splits=4, test_size=None)",13,13,1,"  CO_MES CO_PRDT CO_GEO1 CO_GEO3  rmse  rmse_lr   r2  r2_lr  acc
+0     05    3103      11     999  24.7     28.6  0.4    0.2  0.9"
+6a563fa8-d37a-45eb-9111-a9fd4e715f53,2026-02-01 00:00:00,15,0,_ficut7_feateng0_fi_cut_reduc0.001_fev_26_draft,0.7,20,2,9,6,10,2,0,13,9,1,0,"TimeSeriesSplit(gap=0, max_train_size=None, n_splits=3, test_size=None)",13,13,1,"  CO_MES CO_PRDT CO_GEO1 CO_GEO3  rmse  rmse_lr   r2  r2_lr  acc
+0     06    3103      11     999  33.4     40.8  0.5    0.2  0.9"
+dc12c926-5cb6-42c6-9ef0-5a43a83d4cb3,2026-02-01 00:00:00,15,0,_ficut7_feateng0_fi_cut_reduc0.001_fev_26_draft,0.7,20,2,9,10,11,2,2,17,16,3,1,"TimeSeriesSplit(gap=0, max_train_size=None, n_splits=5, test_size=None)",13,13,1,"  CO_MES CO_PRDT CO_GEO1 CO_GEO3  rmse  rmse_lr   r2  r2_lr  acc
+0     07    3103      11     999  43.4     47.0  0.5    0.4  0.9"
+88b923b7-ee62-48ae-9f30-94ef29f7dbcb,2026-02-01 00:00:00,15,0,_ficut7_feateng0_fi_cut_reduc0.001_fev_26_draft,0.7,20,2,9,10,6,1,0,11,16,1,0,"TimeSeriesSplit(gap=0, max_train_size=None, n_splits=5, test_size=None)",13,13,1,"  CO_MES CO_PRDT CO_GEO1 CO_GEO3  rmse  rmse_lr   r2  r2_lr  acc
+0     08    3103      11     999  35.5     36.6  0.3    0.3  0.9"
+49f7b497-912f-4efd-84ab-fbc3ccfe9ebd,2026-02-01 00:00:00,15,0,_ficut7_feateng0_fi_cut_reduc0.001_fev_26_draft,0.7,20,2,9,14,9,1,0,13,15,4,1,"TimeSeriesSplit(gap=0, max_train_size=None, n_splits=5, test_size=None)",13,13,1,"  CO_MES CO_PRDT CO_GEO1 CO_GEO3  rmse  rmse_lr   r2  r2_lr  acc
+0     09    3103      11     999  35.9     32.0  0.5    0.6  0.9"
+1c80fb59-d303-4d0f-a218-15411dedbd4c,2026-02-01 00:00:00,15,0,_ficut7_feateng0_fi_cut_reduc0.001_fev_26_draft,0.7,20,2,9,17,10,5,2,9,17,5,1,"TimeSeriesSplit(gap=0, max_train_size=None, n_splits=5, test_size=None)",13,13,1,"  CO_MES CO_PRDT CO_GEO1 CO_GEO3  rmse  rmse_lr   r2  r2_lr  acc
+0     10    3103      11     999  21.1     32.8  0.6    0.1  0.9"
+8753e596-3547-459d-921b-6b3453c2f8ef,2026-02-01 00:00:00,15,0,_ficut7_feateng0_fi_cut_reduc0.001_fev_26_draft,0.7,20,2,9,13,0,1,1,5,12,1,0,"TimeSeriesSplit(gap=0, max_train_size=None, n_splits=2, test_size=None)",13,13,1,"  CO_MES CO_PRDT CO_GEO1 CO_GEO3  rmse  rmse_lr   r2  r2_lr  acc
+0     11    3103      11     999  27.2     31.6 -0.0   -0.4  0.9"
+9d2240c5-e6a7-4654-b063-8dce8b6a3568,2026-02-01 00:00:00,15,0,_ficut7_feateng0_fi_cut_reduc0.001_fev_26_draft,0.7,20,2,9,13,4,1,0,6,17,1,1,"TimeSeriesSplit(gap=0, max_train_size=None, n_splits=5, test_size=None)",13,13,1,"  CO_MES CO_PRDT CO_GEO1 CO_GEO3  rmse  rmse_lr   r2  r2_lr  acc
+0     12    3103      11     999  25.8     31.5  0.4    0.1  0.9"
+b4746df1-33eb-4187-8ab0-f324bbcba14f,2026-02-01 00:00:00,15,0,_ficut7_feateng0_fi_cut_reduc0.001_fev_26_draft,0.7,20,2,9,17,3,3,2,9,12,2,0,"TimeSeriesSplit(gap=0, max_train_size=None, n_splits=2, test_size=None)",13,13,1,"  CO_MES CO_PRDT CO_GEO1 CO_GEO3  rmse  rmse_lr   r2  r2_lr  acc
+0     01    3103      11     999  26.0     21.7  0.2    0.4  0.9"
+ad5f890f-534b-410e-a7e8-00967490bfb3,2026-02-01 00:00:00,15,0,_ficut7_feateng0_fi_cut_reduc0.001_fev_26_draft,0.7,20,2,9,15,6,4,2,12,16,2,1,"TimeSeriesSplit(gap=0, max_train_size=None, n_splits=3, test_size=None)",13,13,1,"  CO_MES CO_PRDT CO_GEO1 CO_GEO3  rmse  rmse_lr   r2  r2_lr  acc
+0     02    3103      11     999  35.8     32.1  0.1    0.3  0.5"
